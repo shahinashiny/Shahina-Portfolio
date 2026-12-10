@@ -143,17 +143,19 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mu);font-size
 
 <article class="glass job">
 <div class="job-head">
-<div><h3>LYFT</h3><p class="mu"><b style="color:var(--tx)">Data Engineer</b> · Canada</p></div>
+<div><h3>Lyft</h3><p class="mu"><b style="color:var(--tx)">Data Engineer</b> · Canada</p></div>
 <div class="mono">August 2026 – Present</div>
 </div>
-<div class="hl">Pipeline processing time reduced from 90 to 65 minutes through orchestration and processing improvements.</div>
+<div class="hl">Reduced pipeline execution time by 28%, from 90 to 65 minutes, by optimizing Apache Airflow DAGs and incremental data processing.</div>
 <ul class="tl">
-<li>Built streaming ingestion pipelines with Apache Kafka and PySpark to process transaction and payment events, preparing structured datasets for downstream fraud analysis and machine learning.</li>
-<li>Integrated transaction histories, customer profiles, and payment gateway records using AWS Glue and Snowflake, creating centralized datasets for fraud risk analysis and model training.</li>
-<li>Developed feature engineering pipelines with Python and SQL to calculate transaction frequency and spending velocity, preparing behavioral inputs for downstream machine learning workflows.</li>
-<li>Orchestrated data-processing workflows in Apache Airflow, managing dependencies, incremental loads, and scheduled refreshes for datasets stored in Amazon S3; reduced processing time from 90 to 65 minutes.</li>
-<li>Optimized Spark SQL transformations through partitioning and incremental processing, and tuned Snowflake queries to improve feature extraction performance across transaction datasets.</li>
-<li>Implemented Great Expectations checks for missing transactions and schema changes and monitored pipeline failures in AWS CloudWatch while maintaining secure access to sensitive data.</li>
+<li>Develop streaming data ingestion pipelines using Apache Kafka and PySpark to process transaction and payment events, transforming incoming records into structured datasets for fraud analytics and downstream machine learning workflows.</li>
+<li>Integrate 3 primary data sources, including transaction histories, customer profiles and payment gateway records, using AWS Glue and Snowflake to support centralized fraud risk analysis.</li>
+<li>Build reusable Python and SQL transformations to calculate transaction frequency and spending velocity, enabling consistent behavioral feature generation for downstream analytical applications.</li>
+<li>Optimize Apache Airflow DAGs through incremental loading, dependency management and scheduled Amazon S3 data refreshes, reducing pipeline execution time by 28%, from 90 to 65 minutes.</li>
+<li>Improve Spark SQL processing efficiency through data partitioning and incremental transformations, minimizing redundant processing across recurring transaction workloads.</li>
+<li>Tune Snowflake SQL queries and refine data extraction logic to improve transaction-level data retrieval and downstream feature preparation.</li>
+<li>Implement automated Great Expectations validation checks across 2 critical areas, transaction completeness and schema consistency, identifying data anomalies before downstream consumption.</li>
+<li>Monitor pipeline execution using Amazon CloudWatch, investigate failed processing tasks and maintain secure access to sensitive transaction and customer datasets.</li>
 </ul>
 </article>
 
@@ -162,13 +164,16 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mu);font-size
 <div><h3>Observe.AI</h3><p class="mu"><b style="color:var(--tx)">Data Engineer</b> · India</p></div>
 <div class="mono">January 2021 – December 2024</div>
 </div>
-<div class="hl">Approximately 30% reduction in manual processing effort through recurring workflow automation.</div>
+<div class="hl">Reduced manual processing effort by approximately 30% by automating recurring data ingestion and transformation workflows.</div>
 <ul class="tl">
-<li>Built ETL/ELT pipelines using AWS Glue, Azure Data Factory, Python, and Snowflake to integrate relational database and REST API data for enterprise analytics.</li>
-<li>Optimized SQL queries, data transformations, and storage structures in Amazon Redshift to improve data retrieval and processing efficiency for business intelligence reporting workloads.</li>
-<li>Automated recurring ingestion and processing workflows with Apache Airflow and Python, reducing manual processing effort by approximately 30% while improving scheduling consistency and pipeline reliability.</li>
-<li>Implemented SQL and Python checks for duplicate, incomplete, and inconsistent records; configured CloudWatch and Prometheus monitoring to investigate processing failures and data-quality issues.</li>
-<li>Containerized data-processing applications with Docker and Kubernetes for consistent deployments, coordinating API integrations and reusable data connectors with technical teams to meet enterprise analytics needs.</li>
+<li>Developed ETL/ELT pipelines using Python, AWS Glue, Azure Data Factory and Snowflake to integrate relational database records and REST API data for enterprise analytics and reporting.</li>
+<li>Optimized Amazon Redshift SQL queries, transformation logic and storage structures to improve data retrieval efficiency across recurring business intelligence workloads.</li>
+<li>Automated recurring data ingestion and transformation workflows using Apache Airflow and Python, reducing manual processing effort by approximately 30% while improving scheduling consistency.</li>
+<li>Implemented SQL and Python validation routines covering 3 critical data quality dimensions: duplicate detection, record completeness and data consistency.</li>
+<li>Refined data cleansing and transformation logic to identify inconsistent source records, supporting reliable analytical datasets and reducing avoidable manual reconciliation.</li>
+<li>Configured monitoring using Amazon CloudWatch and Prometheus, investigating pipeline failures, processing anomalies and data quality issues to support reliable workflow execution.</li>
+<li>Containerized data processing applications using Docker and supported Kubernetes-based deployments, improving consistency across application environments.</li>
+<li>Collaborated with engineering teams to develop reusable data connectors, troubleshoot REST API integrations and resolve data processing issues affecting enterprise analytics workloads.</li>
 </ul>
 </article>
 </div></section>
