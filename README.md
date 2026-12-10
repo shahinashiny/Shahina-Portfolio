@@ -4,20 +4,29 @@ Personal portfolio for **Shahina Shaik, Data Engineer**.
 
 **Live website:** https://shahinashiny.github.io/Shahina-Portfolio/  
 **LinkedIn:** https://www.linkedin.com/in/shahina-shaik-8ba21a24a  
-**GitHub profile:** https://github.com/shahinashiny  
-**Academic project case study:** [University Student and Staff Attendance Intelligence Platform](projects/student-staff-attendance-intelligence/README.md)
+**GitHub profile:** https://github.com/shahinashiny
 
 ## Resume-aligned profile
-
-The portfolio content is aligned with the latest resume supplied for the site:
 
 - **Professional summary:** 4+ years of Data Engineering experience.
 - **LYFT, Canada:** Data Engineer · August 2026–Present.
 - **Observe.AI, India:** Data Engineer · January 2021–December 2024.
-- **Academic project:** University Student and Staff Attendance Intelligence Platform · February 2026–July 2026.
-- **Education:** M.S. in Data Analytics, University of Niagara Falls, ON, Canada · July 2026.
+- **Education:** M.S. in Data Analytics, University of Niagara Falls, Ontario, Canada · July 2026.
+- **Key outcomes:** 28% reduction in pipeline execution time (90 to 65 minutes) and approximately 30% reduction in manual processing effort.
 
-The experience entries, project description, education, contact details, and seven technical-skills groups are maintained from the resume. Skill categories are not intended to imply that every technology was used in every role.
+## Featured projects
+
+### University Student and Staff Attendance Intelligence Platform
+
+The academic case study covers attendance, schedules, course, and faculty data; validation; attendance-risk workflows; curated datasets; Power BI reporting; and pipeline/model tracking. The runnable portfolio implementation uses generated synthetic records only. It does not include real institutional data or claim a live university deployment or production model performance.
+
+[Open the project case study](projects/student-staff-attendance-intelligence/README.md)
+
+### Global E-Commerce Sales Data Pipeline on Azure
+
+A data workflow using Azure Data Factory, Azure Data Lake Storage Gen2, Azure Synapse PySpark, cleaned Parquet outputs, and Synapse Serverless SQL. The repository includes data-quality checks, auditable rejects, SQL analytics, architecture documentation, and environment setup instructions. It requires a configured Azure environment to run.
+
+[Open the GitHub repository](https://github.com/shahinashiny/Customer_Account_Analysis_Pipeline_Shahina)
 
 ## About the site
 
@@ -27,13 +36,13 @@ The portfolio is a responsive, single-page static website built with HTML, CSS, 
 
 - Responsive layout with mobile navigation.
 - Animated SVG illustration of data-engineering capability areas.
-- Technical-skills section with category filters.
-- Separate LYFT and Observe.AI experience entries and their resume-stated outcomes.
-- University Student and Staff Attendance Intelligence Platform case study.
+- Technical-skills section organized around the resume skill groups.
+- Separate LYFT and Observe.AI experience entries and resume-stated outcomes.
+- Two featured project case studies with clear implementation and data-scope notes.
 - Education, contact links, and a validated contact form.
 - Reduced-motion styling and keyboard focus states.
 
-The attendance project page links to the project repository. The project implementation uses synthetic demonstration data; no real institutional data, live university deployment, or production model performance is claimed.
+The contact form validates its fields and opens the visitor’s email application with a prefilled message. It does not send messages to a backend.
 
 ## Technology
 
@@ -75,29 +84,28 @@ Shahina-Portfolio/
 
 ## Contact and resume behavior
 
-The contact links use the latest resume details:
-
 - Location: Toronto, ON, Canada
 - Phone: +1 (437) 780-1049
 - Email: Shaikshahina1394@careerattainment.com
 - LinkedIn: https://www.linkedin.com/in/shahina-shaik-8ba21a24a
 - GitHub: https://github.com/shahinashiny
 
-The resume action currently opens an email request rather than publishing the PDF as a public download. This keeps the resume file from being exposed as a public repository asset by default.
+The resume action opens an email request rather than publishing the PDF as a public download. This keeps the resume file from being exposed as a public repository asset by default.
 
-The contact form validates its fields and opens the visitor's email application with a prefilled message. It does not send messages to a backend.
+The contact form validates its fields and opens the visitor’s email application with a prefilled message; it does not send messages to a backend.
 
 ## Deployment
 
-The portfolio URL is the GitHub Pages address above. The site files are in the repository root; after changes are pushed to `main`, confirm that the GitHub Pages deployment completes and then verify the live page.
+The portfolio URL is https://shahinashiny.github.io/Shahina-Portfolio/. Site files are in the repository root. After changes are pushed to `main`, confirm that the GitHub Pages deployment completes and then verify the live page.
 
-## Before publishing further changes
+## Publishing checklist
 
 - Keep employer names, role titles, locations, dates, project details, skills, and education aligned with the latest resume.
-- Check phone, email, LinkedIn, and GitHub links.
-- Test navigation, skills filters, and contact-form email behavior on desktop and mobile.
-- Keep the PDF private unless a public resume download is specifically intended.
-- Never commit passwords, API keys, or cloud credentials.
+- Verify phone, email, LinkedIn, and GitHub links.
+- Test navigation, skill filters, and contact-form email behavior on desktop and mobile.
+- Keep the resume PDF private unless a public download is specifically intended.
+- Review data files and Git history before making any project repository public.
+- Never commit passwords, API keys, access tokens, or cloud credentials.
 
 ## Maintainer
 
