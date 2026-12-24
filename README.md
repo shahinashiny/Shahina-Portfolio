@@ -16,17 +16,27 @@ Personal portfolio for **Shahina Shaik, Data Engineer**.
 
 ## Featured projects
 
+### NOAA Weather Data Lakehouse
+
+A NOAA GHCN-D lakehouse reference implementation using Python, AWS S3, AWS Glue, PySpark, Apache Iceberg, Amazon Athena, Apache Airflow, dbt-athena, Terraform, and GitHub Actions. Resume-stated profiling work covers 436,760 sampled weather observations across 2024–2026 and 133,041 station metadata records. The repository includes source discovery, profiling, data-quality rules, Raw/Silver/Gold modeling, orchestration definitions, infrastructure code, and CI checks.
+
+**Deployment note:** Source profiling and code/configuration validation are included in the repository. The end-to-end AWS pipeline and QuickSight dashboard are not yet deployed in a live AWS account; cloud execution requires a configured AWS environment.
+
+[Open the NOAA lakehouse repository](https://github.com/shahinashiny/weather-lakehouse)
+
 ### University Student and Staff Attendance Intelligence Platform
 
-The academic case study covers attendance, schedules, course, and faculty data; validation; attendance-risk workflows; curated datasets; Power BI reporting; and pipeline/model tracking. The runnable portfolio implementation uses generated synthetic records only. It does not include real institutional data or claim a live university deployment or production model performance.
+An attendance-data pipeline integrating attendance records, class schedules, course information, and faculty data, with validation, attendance-risk workflows, curated datasets, Power BI reporting, and reproducible pipeline/model tracking. The runnable portfolio implementation uses generated synthetic records only.
 
 [Open the project case study](projects/student-staff-attendance-intelligence/README.md)
 
-### Global E-Commerce Sales Data Pipeline on Azure
+### Santa 2026 Program Intelligence Platform
 
-A data workflow using Azure Data Factory, Azure Data Lake Storage Gen2, Azure Synapse PySpark, cleaned Parquet outputs, and Synapse Serverless SQL. The repository includes data-quality checks, auditable rejects, SQL analytics, architecture documentation, and environment setup instructions. It requires a configured Azure environment to run.
+A reproducible Python and SQL project that profiles 1,000 optimization-program records, processes 124,457 instructions, and normalizes 80 upstream provenance records. It includes structural data-quality checks, instruction parsing, operator metrics, DuckDB/SQLite analytical storage, dbt models, a Streamlit dashboard, and GitHub Actions tests.
 
-[Open the GitHub repository](https://github.com/shahinashiny/Customer_Account_Analysis_Pipeline_Shahina)
+**Validation note:** The committed run performs structural validation. Full arithmetic replay and target-coverage checks require the official competition puzzle file, which is not included in the uploaded archive.
+
+[Open the Santa 2026 project repository](https://github.com/shahinashiny/santa-2026-data-engineering-optimization-platform)
 
 ## About the site
 
@@ -38,7 +48,7 @@ The portfolio is a responsive, single-page static website built with HTML, CSS, 
 - Animated SVG illustration of data-engineering capability areas.
 - Technical-skills section organized around the resume skill groups.
 - Separate LYFT and Observe.AI experience entries and resume-stated outcomes.
-- Two featured project case studies with clear implementation and data-scope notes.
+- Three resume-aligned project case studies with clear implementation, deployment, and data-scope notes.
 - Education, contact links, and a validated contact form.
 - Reduced-motion styling and keyboard focus states.
 
