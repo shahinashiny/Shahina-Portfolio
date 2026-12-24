@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Shahina Shaik | Data Engineer | Python, SQL, PySpark, AWS &amp; Snowflake</title>
-<meta name="description" content="Shahina Shaik is a Data Engineer with 4+ years building ETL/ELT pipelines and cloud data platforms using Python, SQL, PySpark, Kafka, Airflow, AWS, and Snowflake.">
-<meta name="keywords" content="Data Engineer, Python, SQL, PySpark, Spark SQL, Apache Airflow, Apache Kafka, ETL, ELT, AWS Glue, Amazon S3, Azure Data Factory, Snowflake, Amazon Redshift, PostgreSQL, Great Expectations, Prometheus, Docker, Kubernetes, Power BI, scikit-learn, XGBoost, MLflow">
+<title>Shahina Shaik | Data Engineer | Python, SQL, PySpark, Kafka, AWS &amp; Snowflake</title>
+<meta name="description" content="Shahina Shaik is a Data Engineer with 4+ years building ETL/ELT pipelines and cloud data platforms using Python, SQL, PySpark, Kafka, Airflow, AWS, and Snowflake. Explore NOAA lakehouse, attendance intelligence, and data analytics projects.">
+<meta name="keywords" content="Data Engineer, Python, SQL, PySpark, Spark SQL, Apache Airflow, Apache Kafka, Apache Iceberg, dbt, DuckDB, ETL, ELT, AWS Glue, Amazon S3, Azure Data Factory, Snowflake, Amazon Redshift, PostgreSQL, Great Expectations, Prometheus, Docker, Kubernetes, Power BI, scikit-learn, XGBoost, MLflow">
 <meta property="og:title" content="Shahina Shaik | Data Engineer | Python, SQL, PySpark, AWS &amp; Snowflake">
 <meta property="og:description" content="4+ years building ETL/ELT pipelines, cloud data platforms, and reliable batch and streaming workflows.">
 <meta property="og:type" content="website">
@@ -108,7 +108,7 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mu);font-size
 <main>
 <section class="hero" id="home"><div class="wrap hgrid">
 <div>
-<div class="mono">Data Engineer | Python · SQL · AWS · Snowflake</div>
+<div class="mono">Data Engineer | Python · SQL · PySpark · Kafka · AWS</div>
 <h1>From <span class="grad">Raw Data</span> to Real-World <span class="grad">Intelligence.</span></h1>
 <p class="mu" style="font-size:1.1rem;max-width:560px">I’m Shahina Shaik, a Data Engineer with 4+ years of experience building ETL/ELT pipelines, cloud data platforms, and dependable datasets for analytics, fraud analysis, reporting, and machine learning. I work across batch and streaming workflows using Python, SQL, PySpark, Kafka, Airflow, AWS, and Snowflake.</p>
 <div class="ind"><div>4+ Years of Data Engineering</div><div>Batch &amp; Streaming Workflows</div><div>Cloud Data Platforms</div><div>Fraud Analysis &amp; Machine Learning</div></div>
@@ -178,40 +178,65 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mu);font-size
 </article>
 </div></section>
 
+
 <section id="work"><div class="wrap rv">
-<div class="mono">Featured Project 01 · Academic project · February 2026 – July 2026</div>
-<h2>University Student and Staff <span class="grad">Attendance Intelligence Platform</span></h2>
-<p class="mu">A university attendance-portal data pipeline combining attendance, schedule, course, and faculty data with validation, attendance-risk workflows, curated reporting datasets, and model/pipeline tracking. The runnable portfolio implementation uses generated synthetic records; it is not a live university deployment and does not claim production model performance.</p>
-<div class="flow" role="list">
-<div role="listitem"><b class="grad">1 · Ingest &amp; Validate</b><span class="mu">Python, SQL, Apache Airflow, REST APIs; attendance, schedules, courses, faculty</span></div>
-<div role="listitem"><b class="grad">2 · Attendance Risk</b><span class="mu">Pandas, scikit-learn, XGBoost; recurring absences and risk indicators</span></div>
-<div role="listitem"><b class="grad">3 · Curate &amp; Report</b><span class="mu">AWS S3, PostgreSQL, Spark, Power BI; attendance, engagement, daily and weekly KPIs</span></div>
-<div role="listitem"><b class="grad">4 · Track &amp; Refresh</b><span class="mu">Docker, Git, MLflow, Airflow; version control, model tracking, scheduling, logging</span></div>
-</div>
-<details open><summary>Pipeline development and data validation</summary><p class="mu">Built a pipeline for a university attendance portal using Python, SQL, Airflow, and REST APIs to combine attendance, schedules, course, and faculty data with validation checks.</p></details>
-<details><summary>Attendance-risk workflows</summary><p class="mu">Developed attendance-risk workflows with Pandas, scikit-learn, and XGBoost to analyze recurring absences and generate risk indicators for students and classes requiring review.</p></details>
-<details><summary>Curated datasets and Power BI reporting</summary><p class="mu">Created curated datasets in AWS S3 and PostgreSQL, using Spark transformations and Power BI dashboards to report attendance trends, engagement, and daily and weekly KPIs.</p></details>
-<details><summary>Pipeline and model workflow integration</summary><p class="mu">Integrated Docker, Git, MLflow, and Airflow into pipeline and model workflows for version control, model tracking, scheduling, logging, and automated data refreshes.</p></details>
-<p class="mono" style="margin-top:18px">Stack: Python · SQL · Apache Airflow · REST APIs · Pandas · scikit-learn · XGBoost · AWS S3 · PostgreSQL · Spark · Power BI · Docker · Git · MLflow</p>
-<p class="mu" style="margin-top:12px"><a class="btn p" href="https://github.com/shahinashiny/Shahina-Portfolio/tree/main/projects/student-staff-attendance-intelligence" target="_blank" rel="noopener noreferrer">View project files on GitHub</a></p>
-<p class="mu" style="margin-top:12px;font-size:.88rem">Demonstration note: the runnable implementation uses synthetic data only. No real student or staff records are included.</p>
+<div class="mono">Selected Academic &amp; Personal Projects</div>
+<h2>Practical data engineering, from <span class="grad">ingestion to insight.</span></h2>
+<p class="mu" style="max-width:780px">Selected projects from my latest resume, highlighting cloud lakehouse design, orchestration, data quality, analytical modeling, and reporting. Each project card distinguishes implemented and profiled work from cloud components that still require deployment.</p>
 
 <article class="glass job">
-<div class="mono">Featured Project 02 · Azure data engineering</div>
-<h3 style="margin-top:10px">Global E-Commerce Sales Data Pipeline on Azure</h3>
-<p class="mu" style="margin-top:10px">Designed a data workflow that ingests source CSV files through Azure Data Factory, stores them in Azure Data Lake Storage Gen2, transforms them with Azure Synapse PySpark, writes cleaned Parquet outputs, and makes the data available through Synapse Serverless SQL.</p>
+<div class="mono">Featured Project 01 · Personal Data Engineering Project · December 2026 – Present</div>
+<h3 style="margin-top:10px">NOAA Weather Data Lakehouse</h3>
+<p class="mu" style="margin-top:10px">Designed a multi-layer AWS lakehouse for NOAA Global Historical Climatology Network Daily (GHCN-D) observations. The project covers source discovery, reproducible profiling, Raw/Silver/Gold data-layer design, data-quality controls, and an orchestration and analytics path for historical weather data.</p>
+<div class="hl">Profiled 436,760 sampled weather observations across 2024–2026 and validated 133,041 station metadata records using reproducible source-profiling workflows.</div>
 <div class="flow" role="list">
-<div role="listitem"><b class="grad">1 · Ingest</b><span class="mu">Source CSV files and Azure Data Factory orchestration</span></div>
-<div role="listitem"><b class="grad">2 · Store</b><span class="mu">Azure Data Lake Storage Gen2</span></div>
-<div role="listitem"><b class="grad">3 · Transform</b><span class="mu">Synapse PySpark, validation, duplicate detection, and auditable rejected records</span></div>
-<div role="listitem"><b class="grad">4 · Query</b><span class="mu">Cleaned Parquet and Synapse Serverless SQL analytics</span></div>
+<div role="listitem"><b class="grad">1 · Discover &amp; Ingest</b><span class="mu">Python source discovery, NOAA S3 path checks, metadata inspection, checksum-aware ingestion design, and immutable Raw storage.</span></div>
+<div role="listitem"><b class="grad">2 · Transform &amp; Validate</b><span class="mu">PySpark parsing, standardization, deduplication, quality rules, and quarantine handling for missing values, measurement flags, and invalid records.</span></div>
+<div role="listitem"><b class="grad">3 · Model &amp; Orchestrate</b><span class="mu">Apache Iceberg Silver/Gold strategy, Apache Airflow DAGs, AWS Glue transformations, and dbt-athena dimensional and aggregate models.</span></div>
+<div role="listitem"><b class="grad">4 · Query &amp; Monitor</b><span class="mu">Amazon Athena analytics, Terraform infrastructure definitions, CloudWatch/SNS monitoring, and GitHub Actions CI validation.</span></div>
 </div>
-<p class="mu">The repository includes setup instructions, PySpark and SQL scripts, quality checks, and architecture documentation. Running it requires an Azure subscription and environment-specific configuration; no fresh cloud execution is claimed here.</p>
-<p class="mono" style="margin-top:14px">Stack: Azure Data Factory · ADLS Gen2 · Azure Synapse · PySpark · Parquet · Serverless SQL</p>
-<p class="mu" style="margin-top:12px"><a class="btn p" href="https://github.com/shahinashiny/Customer_Account_Analysis_Pipeline_Shahina" target="_blank" rel="noopener noreferrer">View Azure project on GitHub</a></p>
+<details><summary>Data architecture and quality</summary><p class="mu">The planned data layers separate immutable NOAA source files in Raw, standardized and deduplicated Iceberg tables in Silver, and business-ready dimensions, observation facts, and daily/monthly marts in Gold. Quality rules route invalid observations to quarantine with explicit rejection reasons.</p></details>
+<details><summary>Engineering workflow</summary><p class="mu">The repository includes Python source checks and profiling utilities, PySpark/Glue job code, Iceberg and dbt-athena models, three chained Airflow DAGs, Terraform configurations, unit tests, and GitHub Actions checks.</p></details>
+<p class="mono" style="margin-top:14px">Stack: Python · SQL · AWS S3 · AWS Glue · PySpark · Apache Iceberg · Amazon Athena · Apache Airflow · dbt-athena · Terraform · GitHub Actions</p>
+<p class="mu" style="margin-top:12px"><a class="btn p" href="https://github.com/shahinashiny/weather-lakehouse" target="_blank" rel="noopener noreferrer">View NOAA lakehouse on GitHub</a></p>
+<p class="mu" style="margin-top:12px;font-size:.88rem"><b>Implementation status:</b> The public repository includes source profiling and automated code/configuration checks. The end-to-end AWS pipeline and QuickSight dashboard are not yet deployed in a live AWS account; provisioning and cloud execution require a configured AWS environment.</p>
+</article>
+
+<article class="glass job">
+<div class="mono">Featured Project 02 · Academic Project · February 2026 – July 2026</div>
+<h3 style="margin-top:10px">University Student and Staff Attendance Intelligence Platform</h3>
+<p class="mu" style="margin-top:10px">Developed an attendance-data platform that combines four university data domains—attendance records, class schedules, course information, and faculty data—to support data validation, attendance-risk analysis, and reporting.</p>
+<div class="flow" role="list">
+<div role="listitem"><b class="grad">1 · Integrate</b><span class="mu">Python, SQL, REST APIs, and Apache Airflow to ingest and schedule attendance, schedule, course, and faculty data.</span></div>
+<div role="listitem"><b class="grad">2 · Validate</b><span class="mu">Data-quality and transformation routines to identify inconsistent attendance records and prepare structured datasets.</span></div>
+<div role="listitem"><b class="grad">3 · Analyze</b><span class="mu">Pandas, scikit-learn, and XGBoost workflows to identify recurring absence patterns and generate risk indicators.</span></div>
+<div role="listitem"><b class="grad">4 · Report</b><span class="mu">Amazon S3, PostgreSQL, Spark, and Power BI for curated datasets and daily/weekly attendance and engagement reporting.</span></div>
+</div>
+<details><summary>Pipeline and reporting workflow</summary><p class="mu">Built automated ETL pipelines across four data domains, applied validation and transformation routines, and created curated datasets with Spark transformations to support Power BI attendance-trend and student-engagement dashboards.</p></details>
+<details><summary>Reproducibility and model tracking</summary><p class="mu">Integrated Docker, Git, and MLflow into the data-processing and analytical workflows to support reproducible deployments, version control, and model tracking.</p></details>
+<p class="mono" style="margin-top:14px">Stack: Python · SQL · PySpark · Apache Airflow · Amazon S3 · PostgreSQL · Power BI · Docker · XGBoost · MLflow</p>
+<p class="mu" style="margin-top:12px"><a class="btn p" href="https://github.com/shahinashiny/Shahina-Portfolio/tree/main/projects/student-staff-attendance-intelligence" target="_blank" rel="noopener noreferrer">View attendance project on GitHub</a></p>
+<p class="mu" style="margin-top:12px;font-size:.88rem">The runnable portfolio implementation uses generated synthetic records; it does not contain real student or staff data.</p>
+</article>
+
+<article class="glass job">
+<div class="mono">Featured Project 03 · Data Engineering Project · February 2026 – July 2026</div>
+<h3 style="margin-top:10px">Santa 2026 Program Intelligence Platform</h3>
+<p class="mu" style="margin-top:10px">Built a reproducible Python data pipeline to ingest and profile optimization-program records, validate serialized instructions, normalize source provenance, and produce analytical datasets for reporting and exploration.</p>
+<div class="hl">Processed 1,000 program records, 124,457 instructions, and 80 upstream provenance records.</div>
+<div class="flow" role="list">
+<div role="listitem"><b class="grad">1 · Ingest &amp; Profile</b><span class="mu">Python and Pandas ingestion of program records and source-provenance data.</span></div>
+<div role="listitem"><b class="grad">2 · Validate</b><span class="mu">Structural data-quality checks, instruction parsing, register analysis, and operator metrics.</span></div>
+<div role="listitem"><b class="grad">3 · Store &amp; Model</b><span class="mu">DuckDB/SQLite analytical storage, dbt staging models, analytical marts, and SQL reporting.</span></div>
+<div role="listitem"><b class="grad">4 · Visualize &amp; Automate</b><span class="mu">Streamlit dashboard, Matplotlib reporting, and GitHub Actions pipeline testing.</span></div>
+</div>
+<details><summary>Validation and lineage</summary><p class="mu">Implemented structural validation and source-lineage normalization, with an optional semantic validation engine for arithmetic replay, exact division, register-state checks, and target coverage when official puzzle metadata is supplied.</p></details>
+<details><summary>Analytical outputs</summary><p class="mu">Created program metrics, operator usage, provenance, and validation outputs, with dbt models and a dashboard-ready analytical layer. Pandas and DuckDB were selected to fit the scale of the 1,000-row dataset.</p></details>
+<p class="mono" style="margin-top:14px">Stack: Python · Pandas · SQL · DuckDB · SQLite · dbt · Apache Airflow · Streamlit · GitHub Actions · Matplotlib</p>
+<p class="mu" style="margin-top:12px"><a class="btn p" href="https://github.com/shahinashiny/santa-2026-data-engineering-optimization-platform" target="_blank" rel="noopener noreferrer">View Santa project on GitHub</a></p>
+<p class="mu" style="margin-top:12px;font-size:.88rem"><b>Validation note:</b> The committed run performs structural validation. Full arithmetic replay and target-coverage checks require the official competition puzzle file, which is not included in the uploaded archive.</p>
 </article>
 </div></section>
-
 <section id="education"><div class="wrap rv">
 <div class="mono">Education</div><h2>Academic <span class="grad">foundation</span></h2>
 <div class="glass" style="max-width:620px"><h3>Master of Science (M.S.) in Data Analytics</h3><p class="mu" style="margin:8px 0 0">University of Niagara Falls, ON, Canada<br>July 2026</p></div>
